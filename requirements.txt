@@ -1,0 +1,4 @@
+'basic packagees'
+'-----------------'
+pandas==2.3.3
+numpy==2.4.0
